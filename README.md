@@ -6,7 +6,6 @@
 
 - **GitHub 仓库（已发布）**：<https://github.com/system-orb/PreMod>
 - **在线安装 / 自动更新链接**：<https://github.com/system-orb/PreMod/raw/main/PreMod.user.js>
-- 本机文件：`C:\Users\Administrator\Downloads\PreMod.user.js`（原 2.4.2 已备份为 `PreMod.user.js.2.4.2.bak`）
 - 脚本管理器：浏览器里的 Tampermonkey / Violentmonkey 均可（你目前用的是 Edge 里的 Tampermonkey）
 - 安装/更新：打开上面的 GitHub 安装链接 → Tampermonkey 安装页点安装；因为脚本里已写入 `@downloadURL/@updateURL` 指向该仓库，以后会自动从 GitHub 更新。安装后 **刷新目标网站页面** 生效。
 
@@ -49,10 +48,3 @@
 
 对每个站点：正常提一个长问题 → 打开 F12 Console 看是否有 `[PreMod:站点]` 日志 → 若触发审核/中断，观察回复是否被保留、面板是否出现存档；把出问题的 **Console 截图 / 应用版本 / 触发时间** 发回来即可针对性修。
 
-## 目录（工作区）
-
-- `premod/src/`：多站点引擎、DeepSeek/Claude 纯逻辑核心、ChatGPT 原代码
-- `premod/build.mjs`：组装脚本（`node premod/build.mjs`）
-- `premod/dist/PreMod.user.js`：构建产物（与 Downloads 里的文件一致）
-- `premod/test/`：Node 单元/集成测试（`node premod/test/*.test.*`）
-- `research/domestic-sites.md`：国内站点机制调研报告（含证据链接与实测清单）
